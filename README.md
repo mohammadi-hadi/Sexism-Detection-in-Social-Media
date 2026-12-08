@@ -24,7 +24,7 @@
 
 ## Abstract
 
-The EXIST 2023 shared task (sEXism Identification in Social neTworks) targets the identification and categorization of sexism in English and Spanish tweets across three subtasks: binary sexism identification, source-intention classification (direct, reported, or judgemental), and multi-label sexism categorization. Our approach combines three multilingual transformer encoders — BERT, XLM-RoBERTa, and DistilBERT — with a voting ensemble, on top of text preprocessing, data augmentation, and class-imbalance handling. Results on the official test set are reported in the [paper](https://ceur-ws.org/Vol-3497/paper-085.pdf).
+The EXIST 2023 shared task (sEXism Identification in Social neTworks) targets the identification and categorization of sexism in English and Spanish tweets across three subtasks: binary sexism identification, source-intention classification (direct, reported, or judgemental), and multi-label sexism categorization. Our approach combines three multilingual transformer encoders (BERT, XLM-RoBERTa, and DistilBERT) with a voting ensemble, on top of text preprocessing, data augmentation, and class-imbalance handling. Results on the official test set are reported in the [paper](https://ceur-ws.org/Vol-3497/paper-085.pdf).
 
 ## Citation
 
@@ -49,9 +49,9 @@ If you use this code, please cite:
 
 This repository holds the code of the M&S NLP team (Utrecht University) for **EXIST 2023** at CLEF 2023. The shared task covers three subtasks on English and Spanish tweets:
 
-- **Task 1 — Sexism identification**: binary classification (sexist vs. non-sexist)
-- **Task 2 — Source intention**: direct, reported, or judgemental
-- **Task 3 — Sexism categorization**: multi-label classification over sexism categories
+- **Task 1 (sexism identification)**: binary classification (sexist vs. non-sexist)
+- **Task 2 (source intention)**: direct, reported, or judgemental
+- **Task 3 (sexism categorization)**: multi-label classification over sexism categories
 
 ## Methods
 
@@ -91,17 +91,17 @@ The EXIST 2023 dataset is distributed by the task organizers and is **not includ
 
 ## Related Work
 
-- [Exist-2023](https://github.com/mohammadi-hadi/Exist-2023) — primary home of this code (identical notebook)
-- [Explainable-Sexism-Detection](https://github.com/mohammadi-hadi/Explainable-Sexism-Detection) — transparent sexism-detection pipeline with SHAP explanations (Applied Sciences, 2024)
-- [MAP-PO](https://github.com/mohammadi-hadi/MAP-PO) — behavioral cluster-driven multi-agent preference optimization for sexism detection (EXIST 2024)
+- [Exist-2023](https://github.com/mohammadi-hadi/Exist-2023): primary home of this code (identical notebook)
+- [Explainable-Sexism-Detection](https://github.com/mohammadi-hadi/Explainable-Sexism-Detection): transparent sexism-detection pipeline with SHAP explanations (Applied Sciences, 2024)
+- [MAP-PO](https://github.com/mohammadi-hadi/MAP-PO): behavioral cluster-driven multi-agent preference optimization for sexism detection (EXIST 2024)
 
 ## License
 
-MIT License — see [LICENSE](LICENSE).
+MIT License (see [LICENSE](LICENSE)).
 
 ## Contact
 
-- **Hadi Mohammadi** — Utrecht University
+- **Hadi Mohammadi**, Utrecht University
 - Website: [mohammadi.cv](https://mohammadi.cv)
 
 ## Acknowledgments
